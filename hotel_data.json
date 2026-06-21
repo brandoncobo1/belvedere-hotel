@@ -1,0 +1,81 @@
+{
+  "_source": "https://www.booking.com/hotel/al/belvedere-vlore1.en-gb.html (extracted 2026-06-21)",
+  "_rule": "SINGLE SOURCE OF TRUTH. Every page reads from this file. Never re-scrape, never re-decide.",
+
+  "hotel_name": "Belvedere Hotel & SPA",
+  "hotel_name_short": "Belvedere",
+  "city": "Vlorë",
+  "country": "Albania",
+  "address": "Rruga Aleksandër Moisiu, 9401 Vlorë, Albania",
+  "address_street": "Rruga Aleksandër Moisiu",
+  "address_postcode": "9401",
+  "phone": "TBD",
+  "phone_digits_for_wa": "TBD",
+  "check_in_time": "From 14:00",
+  "check_out_time": "Until 11:00",
+  "star_rating": 4,
+  "guest_rating": "9.0",
+  "review_count": 768,
+  "description": "Situated in Vlorë, 600 metres from Beach at Government Villas, Belvedere Hotel & SPA features accommodation with a terrace, free private parking and a bar.",
+  "booking_url": "https://www.booking.com/hotel/al/belvedere-vlore1.en-gb.html",
+
+  "room_1_name": "Deluxe Room with Sea View",
+  "room_1_price": 160,
+  "room_1_size_m2": 28,
+  "room_1_beds": "1 double bed",
+  "room_1_image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576629.jpg",
+  "room_1_strip_images": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576629.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701406940.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559595199.jpg"
+  ],
+
+  "room_2_name": "Family Room with Sea View",
+  "room_2_price": 190,
+  "room_2_size_m2": 30,
+  "room_2_beds": "2 single beds and 1 double bed",
+  "room_2_image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576631.jpg",
+  "room_2_strip_images": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576631.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576629.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559577030.jpg"
+  ],
+
+  "room_3_name": "Duplex Suite",
+  "room_3_price": 250,
+  "room_3_size_m2": 70,
+  "room_3_beds": "2 single beds and 2 double beds",
+  "room_3_image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701406940.jpg",
+  "room_3_strip_images": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701406940.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559577030.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559563671.jpg"
+  ],
+
+  "room_4_name": "BOOK_DIRECT_CTA",
+  "room_4_price": null,
+  "room_4_image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559563671.jpg",
+
+  "hero_image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559563671.jpg",
+
+  "gallery_images": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559563671.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576629.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559595199.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559577030.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/559576631.jpg",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701406940.jpg"
+  ],
+
+  "_image_notes": {
+    "559563671": "exterior — lounge chairs and hotel/resort. HERO + gallery exterior + room 4 CTA",
+    "559576629": "bedroom with sea view. Room 1 Deluxe hero + gallery + strips",
+    "559576915": "BATHROOM — excluded per rules",
+    "559595199": "dining table with plates of food + sea view. Gallery restaurant slot",
+    "559577030": "living room with couch and TV (suite living area). Gallery + strips",
+    "559563671_dup": "duplicate ref ok",
+    "559576631": "hotel room with bed and purple chair. Room 2 Family hero + strips",
+    "559576978": "BATHROOM — excluded per rules",
+    "701406940": "lifestyle bedroom (woman with book and wine). Room 3 Duplex Suite hero + strips"
+  }
+}
